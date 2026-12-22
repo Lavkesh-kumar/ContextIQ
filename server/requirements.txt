@@ -1,0 +1,15 @@
+openvino==2026.0.0
+openvino-genai
+huggingface_hub
+fastapi
+uvicorn[standard]
+python-multipart
+faiss-cpu
+numpy
+pandas
+rdflib
+pymupdf
+python-docx
+python-pptx
+sentence-transformers
+langchain-text-splitters

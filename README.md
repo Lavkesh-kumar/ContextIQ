@@ -39,6 +39,8 @@ ContextIQ/
 │
 ├── server/
 │   ├── main.py                 # FastAPI backend (port 7860)
+│   ├── requirements.txt        # backend-only dependencies (Docker + local)
+│   ├── start.sh                # container entrypoint (uvicorn on port 7860)
 │   ├── download_model.py       # Script to download Phi-3 OpenVINO model
 │   └── scripts/
 │       ├── document_parser.py  # PDF, DOCX, XLSX, PPTX, TXT parsers
@@ -49,11 +51,11 @@ ContextIQ/
 ├── model/
 │   └── phi-3-openvino/         # ❌ NOT included in GitHub — must be downloaded
 │
-├── requirements.txt
-├── Dockerfile
-├── start.sh
+├── requirements.txt            # frontend-only dependencies (Streamlit Cloud + local client)
+├── Dockerfile                  # backend-only image (installs server/requirements.txt)
 └── README.md
 ```
+
 
 ## Prerequisites
 
